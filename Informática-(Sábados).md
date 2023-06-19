@@ -8,7 +8,7 @@ _Caso encontrem algum link quebrado, vídeo deletado, etc., me avisem. Pesquisem
 ## Materiais
 
 - [Slides](https://drive.google.com/drive/folders/1D-ZtJJ6t6tyBgTqsYoeyMsZsNzk7f42e?usp=drive_link)
-- [Entregas dos estudantes](https://drive.google.com/drive/folders/1POgN0w4AATCXf5ULYg5psZzXOaqENGU8?usp=sharing)
+- [Entregas dos estudantes](https://drive.google.com/drive/folders/1GJM0It3ZXARuUsQbWHPIPTSsfPP6kAEs?usp=drive_link)
 
 ***
 
