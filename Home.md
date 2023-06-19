@@ -5,6 +5,6 @@ _Caso encontrem algum link quebrado, vídeo deletado, etc., me avisem. Pesquisem
 
 ## Turmas
 
-- [Turma 1 - Sábados](https://github.com/Andyest01/Andyest01.github.io/wiki/Curso-de-Inform%C3%A1tica---S%C3%A1bados)
+- [Turma 1 - Sábados](https://github.com/Andyest01/Andyest01.github.io/wiki/Inform%C3%A1tica-(S%C3%A1bados))
 
 ***
