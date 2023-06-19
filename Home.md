@@ -1,0 +1,28 @@
+# Curso de Informática - Turmas
+
+Nesta página, você encontrará as datas, materiais e atividades para as turmas do curso de Informática.
+_Caso encontrem algum link quebrado, vídeo deletado, etc., me avisem. Pesquisem pelo título do link, pode ter sido postado em outro lugar ou upado por outra conta._
+
+# Turma 1 (Sábados)
+
+## Materiais
+
+- [Slides](https://drive.google.com/drive/folders/1D-ZtJJ6t6tyBgTqsYoeyMsZsNzk7f42e?usp=drive_link)
+- [Entregas dos estudantes](https://drive.google.com/drive/folders/1POgN0w4AATCXf5ULYg5psZzXOaqENGU8?usp=sharing)
+
+***
+
+## Calendário
+
+### 10/06/2023
+
+ - Breve história dos computadores;
+ - Eletricidade;
+ - Hardware;
+ - Mouse e teclado;
+ - Atividade de Digitação.
+
+### 17/06/2023
+
+ - Software;
+ - Atividade de Pastas.
