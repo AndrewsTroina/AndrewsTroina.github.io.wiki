@@ -9,20 +9,20 @@ _Caso encontrem algum link quebrado, vídeo deletado, etc., me avisem. Pesquisem
 
 | Nome                          | Digitação |
 |-------------------------------|-----------|
-| ALINE D AVILA VEIGA           | <img src="https://github.com/AndrewsTroina/AndrewsTroina.github.io/blob/main/v.png" alt="V" width="20" height="20">       |
-| ALISSON RENATO COUTO DA COSTA | [ ]       |
-| BRUNO DE MATTOS MARTINS       | [ ]       |
-| FRANCIELLY DE FARIAS SILVEIRA | [ ]       |
-| LUCIANA PEREIRA DA COSTA      | [ ]       |
-| LUIZ FRANÇA MACEDO COSTA      | [ ]       |
-| MIGUEL FONTES ARRACHÉ         | [ ]       |
-| NAYARA STRASSER CAMARGO       | [ ]       |
-| RONALDO DA SILVA VAZ          | [ ]       |
-| SIBELE FRANK FURTADO          | [ ]       |
-| VICTOR CARVALHO DA ROSA       | [ ]       |
-| YSMAEL LEMOS FARIAS           | [ ]       |
-| MATHEUS CASTANHEIRA RODRIGUES | [ ]       |
-| GUILHERMY GARCIA CORREA       | [ ]       |
+| ALINE D AVILA VEIGA           |    [x]    |
+| ALISSON RENATO COUTO DA COSTA |    [x]    |
+| BRUNO DE MATTOS MARTINS       |    [x]    |
+| FRANCIELLY DE FARIAS SILVEIRA |    [x]    |
+| LUCIANA PEREIRA DA COSTA      |    [x]    |
+| LUIZ FRANÇA MACEDO COSTA      |    [x]    |
+| MIGUEL FONTES ARRACHÉ         |    [x]    |
+| NAYARA STRASSER CAMARGO       |    [x]    |
+| RONALDO DA SILVA VAZ          |    [x]    |
+| SIBELE FRANK FURTADO          |    [x]    |
+| VICTOR CARVALHO DA ROSA       |    [x]    |
+| YSMAEL LEMOS FARIAS           |    [x]    |
+| MATHEUS CASTANHEIRA RODRIGUES |    [x]    |
+| GUILHERMY GARCIA CORREA       |    [x]    |
 
 ## Materiais
 
