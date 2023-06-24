@@ -6,10 +6,10 @@ _Caso encontrem algum link quebrado, vídeo deletado, etc., me avisem. Pesquisem
 # Ensino
 
 ## Entregas:
-[x]
+
 | Nome                          | Digitação |
 |-------------------------------|-----------|
-| ALINE D AVILA VEIGA           | [x]       |
+| ALINE D AVILA VEIGA           | <img src="V.png" alt="V" width="20" height="20">       |
 | ALISSON RENATO COUTO DA COSTA | [ ]       |
 | BRUNO DE MATTOS MARTINS       | [ ]       |
 | FRANCIELLY DE FARIAS SILVEIRA | [ ]       |
