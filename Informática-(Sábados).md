@@ -6,7 +6,7 @@ _Caso encontrem algum link quebrado, vídeo deletado, etc., me avisem. Pesquisem
 # Ensino
 
 ## Entregas:
-
+[x]
 | Nome                          | Digitação |
 |-------------------------------|-----------|
 | ALINE D AVILA VEIGA           | [x]       |
