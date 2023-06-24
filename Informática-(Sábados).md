@@ -7,8 +7,8 @@ _Caso encontrem algum link quebrado, vídeo deletado, etc., me avisem. Pesquisem
 
 ## Entregas:
 
-| Nome                          | Digitação | Pastas1 | Pastas2 | 
-|-------------------------------|-----------|-------------|
+| Nome                          | Digitação |
+|-------------------------------|-----------|
 | ALINE D AVILA VEIGA           | [x]       |
 | ALISSON RENATO COUTO DA COSTA | [ ]       |
 | BRUNO DE MATTOS MARTINS       | [ ]       |
