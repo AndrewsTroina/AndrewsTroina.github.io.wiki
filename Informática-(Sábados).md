@@ -9,7 +9,7 @@ _Caso encontrem algum link quebrado, vídeo deletado, etc., me avisem. Pesquisem
 
 | Nome                          | Digitação |
 |-------------------------------|-----------|
-| ALINE D AVILA VEIGA           | <img src="https://github.com/AndrewsTroina/AndrewsTroina.github.io/blob/main/v.png" alt="V" width="20" height="20">       |
+| ALINE D AVILA VEIGA           | <img src="https://github.com/AndrewsTroina/AndrewsTroina.github.io/blob/main/v.png" alt="V" width="37" height="37">       |
 | ALISSON RENATO COUTO DA COSTA | [ ]       |
 | BRUNO DE MATTOS MARTINS       | [ ]       |
 | FRANCIELLY DE FARIAS SILVEIRA | [ ]       |
