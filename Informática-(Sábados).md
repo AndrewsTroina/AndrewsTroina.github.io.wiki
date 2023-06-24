@@ -25,9 +25,14 @@ _Caso encontrem algum link quebrado, vídeo deletado, etc., me avisem. Pesquisem
  - Eletricidade;
  - Hardware;
  - Mouse e teclado;
- - Atividade de Digitação.
+ - **Atividade de Digitação**.
 
 ### 17/06/2023
 
- - Software;
- - Atividade de Pastas.
+ - Software 1;
+ - **Atividade de Pastas 1**.
+
+### 24/06/2023
+
+ - Software 2;
+ - **Atividade de Pastas 2**.
