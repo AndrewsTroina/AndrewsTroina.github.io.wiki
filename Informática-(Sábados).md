@@ -5,6 +5,25 @@ _Caso encontrem algum link quebrado, vídeo deletado, etc., me avisem. Pesquisem
 
 # Ensino
 
+## Entregas:
+
+| Nome                          | Digitação | Pastas1 | Pastas2 | 
+|-------------------------------|-----------|-------------|
+| ALINE D AVILA VEIGA           | [x]       |
+| ALISSON RENATO COUTO DA COSTA | [ ]       |
+| BRUNO DE MATTOS MARTINS       | [ ]       |
+| FRANCIELLY DE FARIAS SILVEIRA | [ ]       |
+| LUCIANA PEREIRA DA COSTA      | [ ]       |
+| LUIZ FRANÇA MACEDO COSTA      | [ ]       |
+| MIGUEL FONTES ARRACHÉ         | [ ]       |
+| NAYARA STRASSER CAMARGO       | [ ]       |
+| RONALDO DA SILVA VAZ          | [ ]       |
+| SIBELE FRANK FURTADO          | [ ]       |
+| VICTOR CARVALHO DA ROSA       | [ ]       |
+| YSMAEL LEMOS FARIAS           | [ ]       |
+| MATHEUS CASTANHEIRA RODRIGUES | [ ]       |
+| GUILHERMY GARCIA CORREA       | [ ]       |
+
 ## Materiais
 
 - [Slides](https://drive.google.com/drive/folders/1D-ZtJJ6t6tyBgTqsYoeyMsZsNzk7f42e?usp=drive_link)
