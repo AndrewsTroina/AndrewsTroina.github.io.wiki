@@ -7,22 +7,8 @@ _Caso encontrem algum link quebrado, vídeo deletado, etc., me avisem. Pesquisem
 
 ## Entregas:
 
-| Nome                          | Digitação |
-|-------------------------------|-----------|
-| ALINE D AVILA VEIGA           |    [x]    |
-| ALISSON RENATO COUTO DA COSTA |    [x]    |
-| BRUNO DE MATTOS MARTINS       |    [x]    |
-| FRANCIELLY DE FARIAS SILVEIRA |    [x]    |
-| LUCIANA PEREIRA DA COSTA      |    [x]    |
-| LUIZ FRANÇA MACEDO COSTA      |    [x]    |
-| MIGUEL FONTES ARRACHÉ         |    [x]    |
-| NAYARA STRASSER CAMARGO       |    [x]    |
-| RONALDO DA SILVA VAZ          |    [x]    |
-| SIBELE FRANK FURTADO          |    [x]    |
-| VICTOR CARVALHO DA ROSA       |    [x]    |
-| YSMAEL LEMOS FARIAS           |    [x]    |
-| MATHEUS CASTANHEIRA RODRIGUES |    [x]    |
-| GUILHERMY GARCIA CORREA       |    [x]    |
+![Tabela de Notas Excel](https://github.com/AndrewsTroina/AndrewsTroina.github.io/blob/main/images/5027-S%C3%A1bado.PNG)
+
 
 ## Materiais
 
