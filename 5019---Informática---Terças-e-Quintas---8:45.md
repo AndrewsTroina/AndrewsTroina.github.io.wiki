@@ -7,32 +7,28 @@ _Caso encontrem algum link quebrado, vídeo deletado, etc., me avisem. Pesquisem
 
 ## Entregas:
 
-![Tabela de Notas Excel](https://github.com/AndrewsTroina/AndrewsTroina.github.io/blob/main/images/5027-S%C3%A1bado.PNG)
+![Tabela de Notas Excel]()
 
 
 ## Materiais
 
 - [Slides](https://drive.google.com/drive/folders/1D-ZtJJ6t6tyBgTqsYoeyMsZsNzk7f42e?usp=drive_link)
-- [Entregas dos estudantes](https://drive.google.com/drive/folders/1GJM0It3ZXARuUsQbWHPIPTSsfPP6kAEs?usp=drive_link)
 
 ***
 
 ## Calendário
 
-### 10/06/2023
+### 13/06/2023
 
- - Breve história dos computadores;
- - Eletricidade;
- - Hardware;
- - Mouse e teclado;
- - **Atividade de Digitação**.
+ - Introdução ao Excel;
+ - Selecionar e navegar pela Pasta de Trabalho;
+ - Equações matemáticas;
 
-### 17/06/2023
+### 15/06/2023
 
- - Software 1;
- - **Atividade de Pastas 1**.
+ - **Exercício.14.06.2023**.
 
-### 24/06/2023
+### 20/06/2023 -> 22/06/2023
 
- - Software 2;
- - **Atividade de Pastas 2**.
+ - Funções;
+ - **Exercício.14.06.2023** (Continuação).
