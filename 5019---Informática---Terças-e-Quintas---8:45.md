@@ -1,4 +1,4 @@
-# 8019 - Curso de Informática - Terças e Quintas - 8:45
+# 5019 - Curso de Informática - Terças e Quintas - 8:45
 
 Nesta página, você encontrará as datas, materiais e atividades para as turmas do curso de Informática.
 _Caso encontrem algum link quebrado, vídeo deletado, etc., me avisem. Pesquisem pelo título do link, pode ter sido postado em outro lugar ou upado por outra conta._
