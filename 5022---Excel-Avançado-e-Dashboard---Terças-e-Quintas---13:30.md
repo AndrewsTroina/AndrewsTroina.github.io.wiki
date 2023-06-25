@@ -47,6 +47,6 @@ _Caso encontrem algum link quebrado, vídeo deletado, etc., me avisem. Pesquisem
 ### 04/07/2023
 
 - OPERAÇÕES LÓGICAS (booleanas):
- >  E;
- >  OU;
- >  SE ERRO.
+ 1. E;
+ 2. OU;
+ 3. SEERRO.
