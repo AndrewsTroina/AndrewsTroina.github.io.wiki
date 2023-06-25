@@ -20,15 +20,16 @@ _Caso encontrem algum link quebrado, vídeo deletado, etc., me avisem. Pesquisem
 
 ### 13/06/2023
 
- - Funções:
-* ESQUERDA;
-* DIREITA;
-* NÚM.CARACT;
-* PROCURAR.
- - **Avaliação 1.xlsx**.
+- Funções:
+ - ESQUERDA;
+ - DIREITA;
+ - NÚM.CARACT;
+ - PROCURAR.
+- **Avaliação 1.xlsx**.
 
 ### 15/06/2023
 
+- FUNÇÕES:
  - CONCATENAR;
  - EXATO;
  - ARRUMAR;
@@ -37,15 +38,15 @@ _Caso encontrem algum link quebrado, vídeo deletado, etc., me avisem. Pesquisem
  - MINÚSCULA;
  - TIRAR;
  - REPT;
- - **Avaliação 1.xlsx** (continuação).
+- **Avaliação 1.xlsx** (continuação).
 
 ### 20/06/2023 -> 22/06/2023
 
- - **Avaliação 1.xlsx** (continuação).
+- **Avaliação 1.xlsx** (continuação).
 
 ### 04/07/2023
 
- - OPERAÇÕES LÓGICAS (booleanas);
-* E;
-* OU;
-* SE ERRO.
+- OPERAÇÕES LÓGICAS (booleanas);
+ - E;
+ - OU;
+ - SE ERRO.
