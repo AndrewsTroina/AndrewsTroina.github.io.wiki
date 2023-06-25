@@ -5,6 +5,10 @@ _Caso encontrem algum link quebrado, vídeo deletado, etc., me avisem. Pesquisem
 
 ## Turmas
 
-- [Turma 1 - Sábados](https://github.com/AndrewsTroina/AndrewsTroina.github.io/wiki/Inform%C3%A1tica-(S%C3%A1bados))
+- [Turma 5027 - Sábados - 9:00 - Informática](https://github.com/AndrewsTroina/AndrewsTroina.github.io/wiki/Inform%C3%A1tica-(S%C3%A1bados))
+- [Turma 5019 - Terças e Quintas - 8:45 - Informática](https://github.com/AndrewsTroina/AndrewsTroina.github.io/wiki/5019---Inform%C3%A1tica---Ter%C3%A7as-e-Quintas---8:45)
+- [Turma 5020 - Terças e Quintas - 10:30 - Informática](https://github.com/AndrewsTroina/AndrewsTroina.github.io/wiki/5020---Inform%C3%A1tica---Ter%C3%A7as-e-Quintas---10:30)
+- [Turma 5021 - Terças e Quintas - 13:30 - Informática](https://github.com/AndrewsTroina/AndrewsTroina.github.io/wiki/5021---Inform%C3%A1tica---Ter%C3%A7as-e-Quintas---15:15)
+- [Turma 5022 - Terças e Quintas - 15:15 - Excel Avançado e Dashboard](https://github.com/AndrewsTroina/AndrewsTroina.github.io/wiki/5022---Excel-Avan%C3%A7ado-e-Dashboard---Ter%C3%A7as-e-Quintas---13:30)
 
 ***
