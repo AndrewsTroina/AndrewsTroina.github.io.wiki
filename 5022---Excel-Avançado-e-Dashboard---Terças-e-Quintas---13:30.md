@@ -12,7 +12,7 @@ _Caso encontrem algum link quebrado, vídeo deletado, etc., me avisem. Pesquisem
 
 ## Materiais
 
-- [Slides](https://drive.google.com/drive/folders/1D-ZtJJ6t6tyBgTqsYoeyMsZsNzk7f42e?usp=drive_link)
+- [Slides](https://drive.google.com/drive/folders/1seuEfJsv7otvV3sJFSynFMsixvfebQbv?usp=sharing)
 
 ***
 
