@@ -7,7 +7,7 @@ _Caso encontrem algum link quebrado, vídeo deletado, etc., me avisem. Pesquisem
 
 ## Entregas:
 
-![Tabela de Notas Excel]()
+![Tabela de Notas Excel](https://github.com/AndrewsTroina/AndrewsTroina.github.io/blob/main/images/5021.PNG)
 
 
 ## Materiais
