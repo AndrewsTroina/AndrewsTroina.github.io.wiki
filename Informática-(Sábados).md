@@ -53,7 +53,7 @@ _Caso encontrem algum link quebrado, vídeo deletado, etc., me avisem. Pesquisem
  - **Atividade de Pesquisa**
  
 ### 29/07/2023
- - **Atividade de criar Currículo*
+ - **Atividade de criar Currículo**;
  - Atividades de Word completas;
  - Word encerrado.
 
