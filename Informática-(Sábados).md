@@ -18,8 +18,7 @@ _Caso encontrem algum link quebrado, vídeo deletado, etc., me avisem. Pesquisem
 
 ## Calendário
 
-### 10/06/2023
-
+### 10/06/2023 - Introdução e Windows
  - Breve história dos computadores;
  - Eletricidade;
  - Hardware;
@@ -27,11 +26,41 @@ _Caso encontrem algum link quebrado, vídeo deletado, etc., me avisem. Pesquisem
  - **Atividade de Digitação**.
 
 ### 17/06/2023
-
  - Software 1;
  - **Atividade de Pastas 1**.
 
 ### 24/06/2023
-
  - Software 2;
  - **Atividade de Pastas 2**.
+
+### 01/07/2023 - Word
+ - Iniciamos Word;
+ - Ribbons;
+ - Fonte;
+ - **Atividade de Formatação 1**
+
+### 08/07/2023
+ - *Continuação da Atividade*
+ - Parágrafo;
+
+### 15/07/2023
+ - Estilos;
+ - **Atividade de Formatação 2**
+
+### 22/07/2023
+ - ABNT;
+ - Parágrafo
+ - **Atividade de Pesquisa**
+ 
+### 29/07/2023
+ - **Atividade de criar Currículo*
+ - Atividades de Word completas;
+ - Word encerrado.
+
+### 05/08/2023 - Excel
+ - Introdução;
+ - Modo de digitação e modo de seleção de células;
+- Cursores;
+ - Atalhos do Teclado;
+ - Formatar Células;
+ - Formulas matemáticas (se der).
