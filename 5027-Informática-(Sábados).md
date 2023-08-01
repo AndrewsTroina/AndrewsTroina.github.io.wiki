@@ -9,7 +9,6 @@ _Caso encontrem algum link quebrado, vídeo deletado, etc., me avisem. Pesquisem
 
 ![Tabela de Notas Excel](https://github.com/AndrewsTroina/AndrewsTroina.github.io/blob/main/images/5027-S%C3%A1bado.PNG)
 
-
 ## Materiais
 
 - [Slides](https://drive.google.com/drive/folders/1D-ZtJJ6t6tyBgTqsYoeyMsZsNzk7f42e?usp=drive_link)
@@ -53,14 +52,14 @@ _Caso encontrem algum link quebrado, vídeo deletado, etc., me avisem. Pesquisem
  - **Atividade de Pesquisa**
  
 ### 29/07/2023
- - **Atividade de criar Currículo**;
+ - **Atividade de criar Currículo*
  - Atividades de Word completas;
  - Word encerrado.
 
 ### 05/08/2023 - Excel
  - Introdução;
  - Modo de digitação e modo de seleção de células;
-- Cursores;
+ - Cursores;
  - Atalhos do Teclado;
  - Formatar Células;
  - Formulas matemáticas (se der).
