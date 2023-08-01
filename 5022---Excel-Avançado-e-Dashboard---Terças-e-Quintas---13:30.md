@@ -6,12 +6,9 @@ _Caso encontrem algum link quebrado, vídeo deletado, etc., me avisem. Pesquisem
 # Ensino
 
 ## Entregas:
-
 ![Tabela de Notas Excel](https://github.com/AndrewsTroina/AndrewsTroina.github.io/blob/main/images/5022-Excel.PNG)
 
-
 ## Materiais
-
 - [Slides](https://drive.google.com/drive/folders/1seuEfJsv7otvV3sJFSynFMsixvfebQbv?usp=sharing)
 
 ***
@@ -19,7 +16,6 @@ _Caso encontrem algum link quebrado, vídeo deletado, etc., me avisem. Pesquisem
 ## Calendário
 
 ### 13/06/2023
-
 - Funções:
  1. ESQUERDA;
  2. DIREITA;
@@ -28,7 +24,6 @@ _Caso encontrem algum link quebrado, vídeo deletado, etc., me avisem. Pesquisem
 - **Avaliação 1.xlsx**.
 
 ### 15/06/2023
-
 - FUNÇÕES:
  1. CONCATENAR;
  2. EXATO;
@@ -41,12 +36,13 @@ _Caso encontrem algum link quebrado, vídeo deletado, etc., me avisem. Pesquisem
 - **Avaliação 1.xlsx** (continuação).
 
 ### 20/06/2023 -> 22/06/2023
-
 - **Avaliação 1.xlsx** (continuação).
 
 ### 04/07/2023
-
 - OPERAÇÕES LÓGICAS (booleanas):
  1. E;
  2. OU;
  3. SEERRO.
+
+### 01/08/2023
+ - Exercício de INDICE/CORRESP.
