@@ -9,7 +9,6 @@ _Caso encontrem algum link quebrado, vídeo deletado, etc., me avisem. Pesquisem
 
 ![Tabela de Notas Excel](https://github.com/AndrewsTroina/AndrewsTroina.github.io/blob/main/images/5019.PNG)
 
-
 ## Materiais
 
 - [Slides](https://drive.google.com/drive/folders/1D-ZtJJ6t6tyBgTqsYoeyMsZsNzk7f42e?usp=drive_link)
@@ -19,16 +18,17 @@ _Caso encontrem algum link quebrado, vídeo deletado, etc., me avisem. Pesquisem
 ## Calendário
 
 ### 13/06/2023
-
  - Introdução ao Excel;
  - Selecionar e navegar pela Pasta de Trabalho;
  - Equações matemáticas;
 
 ### 15/06/2023
-
  - **Exercício.14.06.2023**.
 
 ### 20/06/2023 -> 22/06/2023
-
  - Funções;
  - **Exercício.14.06.2023** (Continuação).
+
+### 01/08/2023
+ - Começando Internet;
+ - Aula incompleta.
