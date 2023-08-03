@@ -46,3 +46,6 @@ _Caso encontrem algum link quebrado, vídeo deletado, etc., me avisem. Pesquisem
 
 ### 01/08/2023
  - Exercício de INDICE/CORRESP.
+
+### 03/08/2023
+ - **Avaliação Dashboard 1**
