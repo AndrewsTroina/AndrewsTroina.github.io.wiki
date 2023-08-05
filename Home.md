@@ -12,3 +12,7 @@ _Caso encontrem algum link quebrado, vídeo deletado, etc., me avisem. Pesquisem
 - [Turma 5022 - Terças e Quintas - 13:30 - Excel Avançado e Dashboard](https://github.com/AndrewsTroina/AndrewsTroina.github.io/wiki/5022---Excel-Avan%C3%A7ado-e-Dashboard---Ter%C3%A7as-e-Quintas---13:30)
 
 ***
+
+## Conteúdo Programático:
+
+[Informática](https://github.com/AndrewsTroina/AndrewsTroina.github.io/wiki/Inform%C3%A1tica-%E2%80%90-Conte%C3%BAdo-Program%C3%A1tico)
