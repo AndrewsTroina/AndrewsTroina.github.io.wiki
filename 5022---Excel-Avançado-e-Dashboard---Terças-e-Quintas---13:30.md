@@ -49,3 +49,20 @@ _Caso encontrem algum link quebrado, vídeo deletado, etc., me avisem. Pesquisem
 
 ### 03/08/2023
  - **Avaliação Dashboard 1**
+
+### 10/08/2023
+ - Filtro Avançado
+ - Segmentação de dados
+ - Estrutura de Tópicos, Subtotais;
+ - Consolidar dados (ao ter duas planilhas iguais voce cria uma terceira somando os valores das outras duas)
+ - Proteger Planilha
+ - Proteger Pasta de Trabalho
+ - Proteger com Criptografia
+
+### 15/08/2023
+ - Formatação Condicional;
+ - Minigráficos;
+ - Macros;
+ - Congelar Painéis;
+ - Colar gráficos com vínculo no PowerPoint;
+ - Números com Notação Científica.
