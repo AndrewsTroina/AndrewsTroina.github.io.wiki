@@ -62,4 +62,26 @@ _Caso encontrem algum link quebrado, vídeo deletado, etc., me avisem. Pesquisem
  - Cursores;
  - Atalhos do Teclado;
  - Formatar Células;
- - Formulas matemáticas (se der).
+ - Formulas matemáticas.
+
+### 12/08/2023
+ - Funções:
+   1. SOMA;
+   2. MÉDIA;
+   3. MÁXIMO;
+   4. MÍNIMO;
+   5. MAIOR;
+   6. MENOR.
+ - **Lista de Exercícios**.
+
+### 19/08/2023
+ - Lista de Exercícios (Continuação);
+ - Funções:
+   1. SE;
+   2. E;
+   3. OU.
+
+### 26/08/2023
+ - Lista de Exercícios (Continuação);
+ - Função PROCV;
+ - Gráficos.
