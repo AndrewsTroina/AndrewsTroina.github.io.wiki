@@ -85,3 +85,11 @@ _Caso encontrem algum link quebrado, vídeo deletado, etc., me avisem. Pesquisem
  - Lista de Exercícios (Continuação);
  - Função PROCV;
  - Gráficos.
+
+### 02/08/2023
+ - Funções:
+   1. SOMASE;
+   2. CONT.SE;
+   3. CONT.SES;
+ - Outras funções do Dicionario de Fórmulas;
+ - Validação de dados (Lista).
