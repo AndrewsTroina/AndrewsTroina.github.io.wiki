@@ -50,4 +50,50 @@
 - Aplicativos para celular: Download; instalação.
 - Messenger e WhatsApp: enviar mensagem, foto e vídeo;
 - Conceito das principais redes sociais; Postagem de texto, imagens e vídeo em redes sociais;
+
+### E-mail
+#### A importância de se ter um e-mail:
+- Criação de conta em sites: A grande maioria, se não todos os cadastros em sites necessitam de um endereço de e-mail;
+- É mais formal, imprescindível para o ambiente de trabalho (Deve ser acordado entre empresa e empregado, se o empregador tiver acesso aos e-mails do empregado);
+- Conta como um documento oficial;
+- Não pode ser alterado ou apagado pela pessoa que o enviou (diferente de uma mensagem no WhatApp);
+- Ao ter sua própria empresa, o ideal é possuir um domínio próprio para seu e-mail profissional.
+
+---
+
+#### Apresentação da tela inicial do E-mail
+- *Carregar HTML Básico*;
+- *Mudar o Idioma*;
+- Caixa de Entrada;
+- Com Estrela;
+- Adiados;
+- Enviados;
+- Rascunhos;
+- *Mais*;
+	- Importante;
+	- Programados;
+	- Todos os e-mails;
+	- Span;
+	- Lixeira;
+	- *Categorias*:
+		- Social;
+		- Atualizações;
+		- Forum;
+		- Promoções.
+	- Gerenciar Marcadores;
+	- Criar Novo Marcador;
+	- *Marcadores*.
+- Assinatura.
+
+#### Outros serviços
+- Google Drive;
+- Google Maps;
+	- Linha do tempo;
+	- Salvos;
+	- My Maps.
+- YouTube;
+- Agenda;
+- Web Store;
+- Salvos.
+
 ## Power Point
