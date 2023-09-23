@@ -13,6 +13,10 @@ _Caso encontrem algum link quebrado, vídeo deletado, etc., me avisem. Pesquisem
 
 ***
 
+## Slides e Material
+
+[Informática](https://drive.google.com/drive/folders/1seuEfJsv7otvV3sJFSynFMsixvfebQbv?usp=drive_link)
+
 ## Conteúdo Programático:
 
 [Informática](https://github.com/AndrewsTroina/AndrewsTroina.github.io/wiki/Inform%C3%A1tica-%E2%80%90-Conte%C3%BAdo-Program%C3%A1tico)
