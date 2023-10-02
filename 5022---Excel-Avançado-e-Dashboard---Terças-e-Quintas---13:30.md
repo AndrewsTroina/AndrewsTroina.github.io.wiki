@@ -9,7 +9,7 @@ _Caso encontrem algum link quebrado, vídeo deletado, etc., me avisem. Pesquisem
 ![Tabela de Notas Excel](https://github.com/AndrewsTroina/AndrewsTroina.github.io/blob/main/images/5022-Excel.PNG)
 
 ## Materiais
-- [Slides](https://drive.google.com/drive/folders/1seuEfJsv7otvV3sJFSynFMsixvfebQbv?usp=sharing)
+- [Slides](https://drive.google.com/drive/folders/1bfey4pv7QIINRCvJCEZ67v5AVYOZXag_?usp=sharing)
 
 ***
 
