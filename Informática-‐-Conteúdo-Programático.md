@@ -10,6 +10,7 @@
 
 ### Extras
 - [Configurações do WINDOWS 10 Que Você Deveria Mudar Imediatamente!](https://youtu.be/9Cjui1_bBNw)
+- [COMO CONFIGURAR O WINDOWS 10 PARA DEIXAR MAIS RÁPIDO (Fácil)](https://youtu.be/DFLb1uEPvAA)
 
 ## Word
 ### Básico
