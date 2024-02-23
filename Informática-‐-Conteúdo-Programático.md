@@ -7,6 +7,10 @@
 - Área de transferência e lixeira;
 - Operações com Windows Explorer;
 - Personalizações e otimizações no [Windows](https://www.youtube.com/playlist?list=PLygT8WLZkp1Rqq2x1tAz0G-lcfo7k8csm);
+
+### Extras
+- [Configurações do WINDOWS 10 Que Você Deveria Mudar Imediatamente!](https://youtu.be/9Cjui1_bBNw)
+
 ## Word
 ### Básico
 - Apresentação do ambiente de trabalho do [Word](https://www.youtube.com/playlist?list=PLHz_AreHm4dkxM_0dinX7l_WUxpG-VrC-);
