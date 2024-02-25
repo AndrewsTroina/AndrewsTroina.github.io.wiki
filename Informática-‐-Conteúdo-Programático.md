@@ -11,6 +11,7 @@
 ### Extras
 - [Configurações do WINDOWS 10 Que Você Deveria Mudar Imediatamente!](https://youtu.be/9Cjui1_bBNw)
 - [COMO CONFIGURAR O WINDOWS 10 PARA DEIXAR MAIS RÁPIDO (Fácil)](https://youtu.be/DFLb1uEPvAA)
+- [PLAYLIST - Curso de WIndows 10 - Portal Hugo Cursos](https://www.youtube.com/playlist?list=PLxNM4ef1BpxhUSF81ZlKIWHUiBuGbMqQM)
 
 ## Word
 ### Básico
