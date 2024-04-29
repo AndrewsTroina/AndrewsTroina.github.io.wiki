@@ -3,16 +3,12 @@
 Nesta página, você encontrará as datas, materiais e atividades para as turmas do curso de Informática.
 _Caso encontrem algum link quebrado, vídeo deletado, etc., me avisem. Pesquisem pelo título do link, pode ter sido postado em outro lugar ou upado por outra conta._
 
-## Turmas
-
-- [Turma XXXX - Sábados - 9:00 - Informática](https://)
-
-
-***
 
 ## Slides e Material
 
 [Informática](https://drive.google.com/drive/folders/1seuEfJsv7otvV3sJFSynFMsixvfebQbv?usp=drive_link)
+[Vistoria de ](https://drive.google.com/drive/folders/1seuEfJsv7otvV3sJFSynFMsixvfebQbv?usp=drive_link)
+
 
 ## Conteúdo Programático:
 
