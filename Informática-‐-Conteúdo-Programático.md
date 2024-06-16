@@ -45,9 +45,10 @@
 - Utilização de [funções](https://www.youtube.com/watch?v=jpuYGqeL7Ig&list=PLHz_AreHm4dkRZoc0-i4sQeot_62qKi4a&index=12&pp=iAQB);
 - Classificação de listas;
 ## Internet
-- Introdução à internet;
+- Introdução à [internet](https://youtu.be/AABqPceCwZk?list=PL1l2zD2ffDhbZiRNVUtzYg4dm8vx21Cve);
 - Principais serviços, aplicativos, protocolos e meios de acesso;
-- Navegação na Internet;Navegador e suas configurações;
+- [Navegação na Internet](https://youtu.be/6W2X5w8c4RY?list=PL1l2zD2ffDhbZiRNVUtzYg4dm8vx21Cve);
+- [Navegador](https://youtu.be/ZgAyiY-MXvA?list=PL1l2zD2ffDhbZiRNVUtzYg4dm8vx21Cve) e suas [configurações](https://youtu.be/mqjWy_PCd84);
 - Ferramentas de busca;
 - Lista de sites favoritos;
 - Webmail;
