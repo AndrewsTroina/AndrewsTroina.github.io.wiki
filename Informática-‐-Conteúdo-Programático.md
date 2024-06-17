@@ -52,11 +52,11 @@
 - Ferramentas de busca;
 - Lista de sites favoritos;
 - [Webmail](https://youtu.be/Iu9QoLx-pgc?list=PL1l2zD2ffDhbZiRNVUtzYg4dm8vx21Cve);
-- Downloads;
+- [Downloads](https://youtu.be/CgsfFO0JvwY);
 - Recursos para salvar conteúdo das páginas;
-- Aplicativos para celular: Download; instalação.
-- Messenger e WhatsApp: enviar mensagem, foto e vídeo;
-- Conceito das principais redes sociais; Postagem de texto, imagens e vídeo em redes sociais;
+- [Aplicativos para celular](https://youtu.be/4SxHf5Ctmag): Download; instalação.
+- [Messenger](https://youtu.be/1INQJ2pBiwE) e [WhatsApp](https://youtu.be/dR5PNZhaLzU): enviar mensagem, foto e vídeo;
+- Conceito das principais [redes sociais](https://youtu.be/SsK6Qmm8TKY); Postagem de texto, imagens e vídeo em redes sociais;
 
 ### E-mail
 #### A importância de se ter um e-mail:
