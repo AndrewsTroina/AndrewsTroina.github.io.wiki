@@ -103,4 +103,4 @@
 - Web Store;
 - Salvos.
 
-## Power Point
+## Power Point - [Playlist](https://www.youtube.com/playlist?list=PL-QAz5R5Rlm5Lkhsh2ln7ZjHz14iUr75e)
