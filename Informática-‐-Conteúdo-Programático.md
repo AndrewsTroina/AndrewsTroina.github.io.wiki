@@ -33,7 +33,7 @@
  - Criação de um [formulário automático](https://youtu.be/CQON4mdWPTM);
 ## Excel
 ### Básico
-- Apresentação do ambiente de trabalho do [Excel](https://www.youtube.com/playlist?list=PLFVUrXYB__lbg2ttKhleZbLfXABwtx2ni);
+- Apresentação do ambiente de trabalho do [Excel (Playlist)](https://www.youtube.com/playlist?list=PLFVUrXYB__lbg2ttKhleZbLfXABwtx2ni);
 - Definição de pasta de trabalho e planilha;
 - Operações com arquivos;
 - Operações com planilhas;
