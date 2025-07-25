@@ -8,8 +8,6 @@ _Caso encontrem algum link quebrado, vídeo deletado, etc., me avisem. Pesquisem
 
 [Informática](https://drive.google.com/drive/folders/1seuEfJsv7otvV3sJFSynFMsixvfebQbv?usp=drive_link)
 
-[Vistoria de Containers](https://drive.google.com/drive/folders/158QMFwvnb75pAUzqfQCDyhylGfhT2wkJ?usp=drive_link)
-
 
 ## Conteúdo Programático:
 
